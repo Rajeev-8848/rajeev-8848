@@ -23,7 +23,7 @@
 const rajeev = {
   title: "CS Student",
   stack: {
-    languages: ["HTML", "CSS", "JavaScript"],
+    languages: ["HTML", "CSS", "JavaScript", "Python"],
     design: ["Figma", "Photoshop"],
     focus: ["Frontend Development", "Graphics Designing", "UI/UX"],
   },
