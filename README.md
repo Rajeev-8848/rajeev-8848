@@ -57,19 +57,6 @@ const rajeev = {
 
 </div>
 
-### 🏆 Trophies
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Rajeev-8848&theme=nord&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
-</div>
-
-### 📈 Contribution Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rajeev-8848&theme=nord&color=7dd3fc&line=7dd3fc&point=ffffff&hide_border=true" alt="Activity Graph"/>
-</div>
-
----
 
 ### 🤝 Connect With Me
 
