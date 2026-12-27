@@ -27,8 +27,6 @@ const rajeev = {
     design: ["Figma", "Photoshop"],
     focus: ["Frontend Development", "Graphics Designing", "UI/UX"],
   },
-  launchedProjects: [],
-  certifications: [],
   status: "Learning, designing, and building on GitHub",
   openTo: "Full-time / Internship opportunities",
 };
